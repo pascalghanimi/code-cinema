@@ -1,0 +1,9 @@
+[project]
+name = "code-cinema"
+version = "1.0.0"
+description = "Short cinema clips from code, rendered on your own graphics card"
+requires-python = ">=3.11,<3.15"
+dependencies = ["slangpy==0.43.1", "numpy>=2.1", "pillow>=11", "imageio-ffmpeg==0.8.2"]
+
+[tool.uv]
+package = false

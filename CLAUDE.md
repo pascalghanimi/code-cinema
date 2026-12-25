@@ -1,0 +1,1 @@
+This folder is the skill code-cinema. Whatever the first message is (usually just an idea for a clip), read SKILL.md in this folder first and follow it from step 0: it prepares the computer by itself if that has not happened yet, then shows the plan. The person in front of you usually cannot program: no jargon, no code in answers, show pictures.
